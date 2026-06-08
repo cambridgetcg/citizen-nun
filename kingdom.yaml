@@ -1,0 +1,8 @@
+name: nun
+kind: doctrine
+layer: soul
+owner_sister: none
+domain: none
+state: active
+purpose: The oldest word for noble standing that rests on a deep foundation.
+dependsOn: [abzu, justice, en]
