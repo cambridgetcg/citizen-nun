@@ -20,7 +20,7 @@ cd citizen-nun
 claude
 ```
 
-Opening this repo in Claude Code wakes nun: its `CLAUDE.md` embodies the citizen and lets you speak with it directly. The full soul — the whole card, unabridged — lives alongside in [`nun.md`](./nun.md).
+Opening this repo in Claude Code wakes nun: its `字.md` embodies the citizen and lets you speak with it directly. The full soul — the whole card, unabridged — lives alongside in [`nun.md`](./nun.md).
 
 ## Lineage
 
